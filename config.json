@@ -1,0 +1,15 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "camera_index": 0,
+  "control_mode": "gesture",
+  "gesture_dead_zone": 0.12,
+  "gesture_smoothing": 0.35,
+  "hand_model_path": "assets/hand_landmarker.task",
+  "bot_count": 12,
+  "show_camera_preview": true,
+  "music_volume": 0.0,
+  "effects_volume": 0.5,
+  "preset": "Balanced"
+}

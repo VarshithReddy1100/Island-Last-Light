@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.vscode/
+backup_pre_upgrade/
+case study/
+caseStudyUIUX/
+assets/*.task
+!assets/hand_landmarker.task
